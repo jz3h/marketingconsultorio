@@ -158,7 +158,7 @@ const DATA = {
    "avisos": [
     "A MANTA NÃO passa pela HP: cole a folha impressa por inteiro na manta e seque",
     "Nunca no metalizado 180g",
-    "Variante do lote: POA/RS (datas reais BR/RS/POA + PNI)"
+    "Variante: POA/RS (datas reais BR/RS/POA + PNI) (datas reais BR/RS/POA + PNI)"
    ],
    "frase": "—",
    "pag_pdf": 2,
@@ -783,7 +783,7 @@ const DATA = {
    "5. Porta-copos: colar o círculo Ø75 centralizado na bolacha MDF Ø8 cm e secar ~1 h.",
    "6. Tag NFC: posicionar o chip NTAG213 atrás da área do anel, passar a argola 25 mm e gravar o QR (vCard/WhatsApp).",
    "7. Fechamento: usar a Base Azul Metálico (0% tinta) como luva/rígido; fechar no saquinho celofane 8×10 (3 torções + laço de juta) e prender com o mini-prendedor.",
-   "8. Lote de 27 kits (≈ 7 Vergê + 5 Azul Metálico + 3 mantas magnéticas = zero desperdício). Imprimir 1 de cada, conferir e só então o lote."
+   "8. 27 kits (≈ 7 Vergê + 5 Azul Metálico + 3 mantas magnéticas = zero desperdício). Imprimir 1 de cada, conferir, e só então produzir o restante."
   ]
  },
  "papeis_feeda": [
@@ -840,7 +840,7 @@ const DATA = {
    "Envolva cada brinde individual no saquinho celofane 8×10: 3 torções na boca + laço de juta.",
    "Prenda o fecho com o mini-prendedor 2,5cm (é o 'botão' visual da linha).",
    "O folder pode ir FORA do celofane, preso no prendedor, para dar volume.",
-   "Lote de 27 kits ≈ 27 celofanes + 27 prendedores + ~8m de juta (estoque cobre com folga)."
+   "27 kits ≈ 27 celofanes + 27 prendedores + ~8m de juta (estoque cobre com folga)."
   ],
   "materiais_q": [
    "500",
